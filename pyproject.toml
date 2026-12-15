@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "messagio-sdk"
+version = "0.1.0"
+description = "Messagio server SDK: API-key client, CRM ingest, identity tokens and webhook verification"
+dynamic = ["readme"]
+requires-python = ">=3.9"
+# PEP 639 SPDX expression; setuptools reads it from 77 on, and then refuses a license classifier.
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Messagio Inc.", email = "support@messag.io" }]
+dependencies = []
+classifiers = ["Typing :: Typed", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://messag.io"
+Source = "https://github.com/autopus-ai/messagio-python"
+
+[tool.setuptools.dynamic]
+readme = { file = ["README.md", "CHANGELOG.md"], content-type = "text/markdown" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+msgmcp = ["py.typed"]
