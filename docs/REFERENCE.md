@@ -280,6 +280,7 @@ Generated method table:
 | cancel_rcs_message | public | POST /v1/workspaces/{workspace_id}/rcs/messages/{message_id}/cancel |
 | cancel_rcs_message_group | public | POST /v1/workspaces/{workspace_id}/rcs/message-groups/{group_id}/cancel |
 | create_audience_snapshot | public | POST /v1/workspaces/{workspace_id}/audience-snapshots |
+| create_batch | public | POST /v1/workspaces/{workspace_id}/message-batches |
 | create_kakao_alimtalk_message | public | POST /v1/workspaces/{workspace_id}/kakao/alimtalk/messages |
 | create_kakao_alimtalk_message_group | public | POST /v1/workspaces/{workspace_id}/kakao/alimtalk/message-groups |
 | create_kakao_brand_message | public | POST /v1/workspaces/{workspace_id}/kakao/brand-messages |
@@ -297,6 +298,7 @@ Generated method table:
 | dispatch_now_kakao_send_group | public | POST /v1/workspaces/{workspace_id}/kakao/send-groups/{group_id}/dispatch-now |
 | estimate_message_group | public | POST /v1/workspaces/{workspace_id}/message-estimates |
 | export_messages | P5 | GET /v1/messages/export |
+| get_batch | public | GET /v1/workspaces/{workspace_id}/message-batches/{batch_id} |
 | get_kakao_alimtalk_message | public | GET /v1/workspaces/{workspace_id}/kakao/alimtalk/messages/{message_id} |
 | get_kakao_alimtalk_message_group | public | GET /v1/workspaces/{workspace_id}/kakao/alimtalk/message-groups/{group_id} |
 | get_kakao_brand_message | public | GET /v1/workspaces/{workspace_id}/kakao/brand-messages/{message_id} |
